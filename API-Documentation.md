@@ -201,3 +201,15 @@ You can seamlessly switch the example endpoint for various functionalities:
 | `/testimg`     | DELETE      | Delete an image (controller not implemented in provided code)    | N/A                                         | N/A             | N/A            |
 | `/testimg`     | PATCH       | Update an image (controller not implemented in provided code)    | N/A                                         | N/A             | N/A            |
 | `/testimg/:id` | GET         | Get an image by ID (controller not implemented in provided code) | N/A                                         | N/A             | Public         |
+
+## Error Handling
+
+- This API handles errors and provides appropriate error messages in JSON format. Please refer to the API documentation for specific error responses for each endpoint.
+
+## Testing
+
+- For testing purposes, you can use the provided test cases and use tools like Postman or cURL to interact with the API endpoints.
+
+<br>
+
+> For any questions or issues related to this API, please [contact the project maintainers](mailto:yhammani.dev@gmail.com).
