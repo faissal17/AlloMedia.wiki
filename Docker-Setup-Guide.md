@@ -67,7 +67,7 @@ Ensure that Docker is installed on your system. If not, download and install it 
 
 ### 2. Docker Compose Configuration
 
-- Refer to [docker-compose.md](./docker-compose.md) for configuring Docker Compose. This file defines services for the AlloMedia application and PostgreSQL database.
+- Refer to [docker-compose.md](https://github.com/faissal17/AlloMedia/wiki/Docker-Compose-Configuration-Guide) for configuring Docker Compose. This file defines services for the AlloMedia application and PostgreSQL database.
 
 ### 3. Building Docker Image
 
