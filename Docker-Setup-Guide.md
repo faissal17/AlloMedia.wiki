@@ -63,7 +63,7 @@ Ensure that Docker is installed on your system. If not, download and install it 
 
 ### 1. Dockerfile
 
-- Refer to [docker-file.md](./docker-file.md) for the Dockerfile setup. This file contains instructions for building a Docker image for the AlloMedia application.
+- Refer to [docker-file.md](https://github.com/faissal17/AlloMedia/wiki/Dockerfile-Integration-Guide) for the Dockerfile setup. This file contains instructions for building a Docker image for the AlloMedia application.
 
 ### 2. Docker Compose Configuration
 
