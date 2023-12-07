@@ -93,14 +93,6 @@ jobs:
 
 For more information on GitHub Actions and customization options, refer to the official GitHub Actions documentation:
 
-- [GitHub Actions Documentation](https://docs.github.com/en/actions)
-
-Click [here](./ci-cd-guide.md) for the full CI/CD guide.
-
-## Resources and Further Information
-
-For more information on GitHub Actions and customization options, refer to the official GitHub Actions documentation:
-
 
 - **GitHub Actions Documentation**
 
